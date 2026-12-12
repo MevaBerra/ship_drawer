@@ -20,29 +20,6 @@
           <diffuse>0.8 0.1 0.1 1</diffuse>
         </material>
       </visual>
-cat > ~/ship_ws/src/ship_drawer/models/simple_ship/model.sdf << 'EOF'
-<?xml version="1.0"?>
-<sdf version="1.6">
-  <model name="simple_ship">
-    <link name="hull">
-      <pose>0 0 0.15 0 0 0</pose>
-      <inertial>
-        <mass>20.0</mass>
-        <inertia>
-          <ixx>1.0</ixx><iyy>2.0</iyy><izz>2.5</izz>
-          <ixy>0</ixy><ixz>0</ixz><iyz>0</iyz>
-        </inertia>
-      </inertial>
-      <collision name="hull_collision">
-        <geometry><box><size>1.2 0.5 0.2</size></box></geometry>
-      </collision>
-      <visual name="hull_visual">
-        <geometry><box><size>1.2 0.5 0.2</size></box></geometry>
-        <material>
-          <ambient>0.6 0.1 0.1 1</ambient>
-          <diffuse>0.8 0.1 0.1 1</diffuse>
-        </material>
-      </visual>
     </link>
 
     <link name="left_thruster">
