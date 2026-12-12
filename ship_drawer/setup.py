@@ -25,6 +25,7 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'crescent_node = ship_drawer.crescent_node:main',
         ],
     },
 )
